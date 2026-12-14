@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自由性别x_自由性别x品牌理念_自由性别x多元表达社区</title>
+<meta name="description" content="自由性别x是一个专注多元性别表达与自我认同的社区品牌，提供理念解读、生活方式指南、社群活动与人物故事，倡导尊重差异、自由表达、平等共处。">
+<meta name="keywords" content="自由性别x,多元性别表达,性别认同,自我表达,社群活动,平等共处">
+<meta name="author" content="自由性别x">
+<meta name="theme-color" content="#2f5d8a">
+<link rel="canonical" href="https://www.ziyouxingbiex.com/">
+<meta property="og:title" content="自由性别x_自由性别x品牌理念_自由性别x多元表达社区">
+<meta property="og:description" content="自由性别x专注多元性别表达与自我认同，提供理念解读、生活方式指南、社群活动与人物故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#4f8fbf;
+  --brand-3:#7fb8e0;
+  --accent:#e07a5f;
+  --accent-soft:#f4d6cd;
+  --ink:#1d2a36;
+  --ink-2:#3d4f60;
+  --muted:#6b7c8c;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2f8a6b;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,60,90,.10);
+  --shadow-lg:0 14px 40px rgba(31,60,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.32;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);border:0}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,93,138,.3);
+}
+.nav-list{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;margin-left:auto;
+}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a[aria-current="true"]{background:#e8f1f9;color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:.5rem;margin-left:.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font:inherit;font-weight:600;
+  padding:.55rem 1.1rem;border-radius:999px;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,138,.28)}
+.btn-primary:hover{background:#254b70;color:#fff;transform:translateY(-1px)}
+.btn-ghost{background:#eaf2f9;color:var(--brand)}
+.btn-ghost:hover{background:#d9e9f6;color:#254b70}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eaf2f9;border:none;
+  width:42px;height:42px;border-radius:12px;cursor:pointer;
+  color:var(--brand);font-size:1.1rem;
+}
+@media(max-width:900px){
+  .nav-toggle{display:grid;place-items:center}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.15rem;display:none;
+    box-shadow:0 18px 30px rgba(31,60,90,.10);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.75rem .8rem;font-size:1rem}
+  .nav-actions{margin-left:0;padding-bottom:.4rem}
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -8%,rgba(224,122,95,.16),transparent 62%),
+    radial-gradient(760px 420px at 6% 0%,rgba(127,184,224,.34),transparent 60%),
+    linear-gradient(160deg,#eaf3fa 0%,#f4f8fb 60%,#fdf4f0 100%);
+  padding:4.2rem 0 4.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.32rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{color:#16324c;margin-bottom:.7rem}
+.hero h1 .hl{
+  background:linear-gradient(transparent 62%,var(--accent-soft) 62%);
+  padding:0 .18em;
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.1rem;max-width:30rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/4.4;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-1rem;left:-.6rem;
+  background:#fff;border-radius:16px;padding:.75rem 1rem;
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.65rem;max-width:16rem;
+}
+.hero-badge .ico{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:#eaf2f9;color:var(--brand);display:grid;place-items:center;font-weight:800;
+}
+.hero-badge small{display:block;color:var(--muted);font-size:.78rem;line-height:1.4}
+.hero-badge strong{font-size:.92rem;color:#16324c}
+@media(max-width:900px){
+  .hero{padding:2.6rem 0 3.4rem}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/11}
+  .hero-badge{left:auto;right:.4rem;bottom:-1.2rem}
+  .hero-stats{max-width:none}
+}
+@media(max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+
+/* 通用区块 */
+section{padding:4rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.85rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+
+/* 理念 */
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.value-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.value-card .vi{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f0f9,#f4f8fb);color:var(--brand);font-weight:800;
+  margin-bottom:.9rem;
+}
+.value-card h3{color:#16324c}
+.value-card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+@media(max-width:900px){.values-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.values-grid{grid-template-columns:1fr}}
+
+/* 主张 + 图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{color:#16324c}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0}
+.checklist li{
+  position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.97rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05em;
+  width:1.25rem;height:1.25rem;border-radius:50%;
+  background:#e5f3ee;color:var(--ok);font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;
+}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:1.8rem}}
+
+/* 生活方式 卡片网格 */
+.life-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.life-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.life-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.life-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.life-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.life-body h3{margin-bottom:.4rem;color:#16324c;font-size:1.05rem}
+.life-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;
+  background:#eaf2f9;color:var(--brand);border-radius:999px;padding:.16rem .6rem;margin-bottom:.6rem;
+  width:fit-content;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:.5rem}
+.read-link{font-size:.88rem;font-weight:600;color:var(--brand)}
+.read-link:hover{color:var(--accent)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  background:#f2f7fb;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.28rem .7rem;font:inherit;font-size:.82rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.like-btn:hover{background:#e5eff8;color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:#fdeae4;border-color:#f0c3b6;color:var(--accent);font-weight:700}
+.like-btn:active{transform:scale(.94)}
+@media(max-width:980px){.life-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.life-grid{grid-template-columns:1fr}}
+
+/* 人物 */
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.person img{
+  width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #eaf2f9;
+}
+.person h3{font-size:1rem;margin-bottom:.2rem;color:#16324c}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.person p{font-size:.87rem;color:var(--muted);margin-bottom:0}
+@media(max-width:980px){.people-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.people-grid{grid-template-columns:1fr}}
+
+/* 活动 / 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;font-weight:500;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  flex:1 1 220px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.36rem .5rem .36rem .95rem;
+}
+.search-box input{
+  border:none;outline:none;font:inherit;flex:1;background:transparent;color:var(--ink);min-width:0;
+}
+.search-box input::placeholder{color:#9aabb9}
+.search-box .search-hint{font-size:.78rem;color:var(--muted);white-space:nowrap;padding-right:.4rem}
+.event-list{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.event{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.event:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.event-date{
+  flex:none;width:60px;height:66px;border-radius:13px;
+  background:linear-gradient(145deg,#eaf2f9,#dcebf7);
+  display:grid;place-items:center;text-align:center;color:var(--brand);
+}
+.event-date b{display:block;font-size:1.25rem;line-height:1}
+.event-date span{font-size:.72rem;letter-spacing:1px}
+.event-body h3{font-size:1.02rem;margin-bottom:.3rem;color:#16324c}
+.event-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.55rem}
+.event-meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem}
+.event-meta em{font-style:normal;color:var(--brand);font-weight:600}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2.2rem 1rem;font-size:.95rem;
+}
+@media(max-width:820px){.event-list{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:none;border:none;cursor:pointer;font:inherit;font-weight:600;
+  color:#16324c;text-align:left;padding:1rem 1.2rem;font-size:1rem;
+}
+.faq-q:hover{background:#f7fbfe}
+.faq-q .chev{
+  flex:none;width:24px;height:24px;border-radius:50%;background:#eaf2f9;color:var(--brand);
+  display:grid;place-items:center;font-size:.78rem;transition:transform .25s;
+}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{
+  display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{display:block}
+.faq-a p{margin-bottom:.5em}
+.faq-a p:last-child{margin-bottom:0}
+
+/* 订阅 / 加入 */
+.join{
+  background:
+    radial-gradient(700px 320px at 92% 0%,rgba(224,122,95,.18),transparent 60%),
+    linear-gradient(150deg,#2f5d8a,#3f6f9c 60%,#4f8fbf);
+  color:#fff;border-radius:26px;padding:2.8rem 2.4rem;
+  box-shadow:var(--shadow-lg);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.join h2{color:#fff}
+.join p{color:#dbe9f5;margin-bottom:0}
+.join-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.join-form input{
+  flex:1 1 180px;min-width:150px;border:none;border-radius:999px;
+  padding:.72rem 1.1rem;font:inherit;color:var(--ink);outline:none;
+}
+.join-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.5)}
+.join-form .btn{background:var(--accent);color:#fff}
+.join-form .btn:hover{background:#cf6247;color:#fff}
+.join-note{font-size:.8rem;color:#cfe2f1;margin-top:.7rem}
+.join-msg{font-size:.88rem;font-weight:600;color:#fff3d6;margin-top:.6rem;min-height:1.2em}
+@media(max-width:860px){.join{grid-template-columns:1fr;padding:2rem 1.4rem;border-radius:20px}}
+
+/* 页脚 */
+.site-footer{background:#152836;color:#c3d3e0;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#a8bccd;margin-bottom:.6rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3d3e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.8rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+  font-size:.82rem;color:#8ba2b6;
+}
+.footer-bottom .fb-links{display:flex;gap:1rem;flex-wrap:wrap}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* 通用交互组件 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#16324c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;z-index:150;
+}
+.back-top.show{opacity:1;visibility:visible;transform:none}
+.back-top:hover{background:#254b70}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,36,54,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;
+  padding:1.8rem;box-shadow:var(--shadow-lg);position:relative;
+  animation:pop .25s ease-out;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:#16324c}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.8rem;width:34px;height:34px;border-radius:50%;
+  border:none;background:#f0f5fa;color:var(--ink-2);cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:#e2ecf5}
+.copy-row{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.copy-row input{
+  flex:1 1 160px;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font:inherit;font-size:.86rem;color:var(--ink-2);background:#f8fbfd;
+}
+.copy-row .btn{background:var(--brand);color:#fff;font-size:.88rem;padding:.55rem 1rem}
+.copy-row .btn:hover{background:#254b70;color:#fff}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="自由性别x 首页">
+      <span class="logo-mark" aria-hidden="true">自</span>
+      自由性别x
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#vision">品牌理念</a></li>
+      <li><a href="#life">生活方式</a></li>
+      <li><a href="#people">人物故事</a></li>
+      <li><a href="#events">社群活动</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li class="nav-actions">
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享</button>
+        <a class="btn btn-primary" href="#join">加入社群</a>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>自由性别x · 多元表达品牌官网</span>
+        <h1 id="heroTitle">自由性别x，让每一种<span class="hl">自我表达</span>都被看见</h1>
+        <p class="hero-lead">自由性别x 是一个关注多元性别表达与自我认同的社区品牌。我们相信，性别不是一条单向轨道，而是一片可以自由行走的原野。这里汇聚理念解读、生活方式指南、真实人物故事与线下社群活动，为每一个愿意诚实面对自己的人，提供被理解、被尊重、被支持的空间。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#life">探索生活方式</a>
+          <a class="btn btn-ghost" href="#people">阅读人物故事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>38</b><span>座城市社群联动</span></div>
+          <div class="stat"><b>120+</b><span>场主题分享活动</span></div>
+          <div class="stat"><b>6.8万</b><span>位表达者同行</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80"
+             alt="自由性别x 社群伙伴在户外相聚交流，展现多元性别表达的轻松氛围" width="900" height="990" fetchpriority="high">
+        <div class="hero-badge">
+          <span class="ico" aria-hidden="true">∞</span>
+          <div><strong>表达没有标准答案</strong><small>自由性别x 年度主题 · 尊重差异，平等共处</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="vision" aria-labelledby="visionTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Vision</span>
+        <h2 id="visionTitle">自由性别x 的三条品牌理念</h2>
+        <p>自由性别x 不替任何人定义你是谁。我们做的事情更简单：把理解讲清楚，把空间留出来，把支持送到需要的人身边。</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card">
+          <div class="vi" aria-hidden="true">01</div>
+          <h3>尊重差异</h3>
+          <p>差异不是问题，误解才是。自由性别x 通过科普内容与对话工作坊，帮助公众理解性别认同、性别表达的多样性，减少以“正常”为名的评判，让差异在日常里自然存在。</p>
+        </article>
+        <article class="value-card">
+          <div class="vi" aria-hidden="true">02</div>
+          <h3>自由表达</h3>
+          <p>衣着、称谓、声音、兴趣，都不必被性别框住。自由性别x 鼓励每个人在安全的前提下，找到舒服的表达方式，也尊重他人选择沉默与低调的权利。</p>
+        </article>
+        <article class="value-card">
+          <div class="vi" aria-hidden="true">03</div>
+          <h3>平等共处</h3>
+          <p>平等不是口号，而是具体的规则：活动中的发言顺序、社群里的称呼确认、工作中的机会分配。自由性别x 把这些细节写进社群公约，让共处有据可依。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理念深读 图文 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80"
+           alt="自由性别x 工作坊现场，参与者围坐讨论性别表达与自我认同话题" width="1000" height="800" loading="lazy">
+      <div>
+        <h2 id="aboutTitle">从一次对话开始，理解“自由性别x”</h2>
+        <p>“自由性别x”里的 x，不是未知数，而是一个开放的占位符——它代表所有尚未被语言准确描述、却真实存在的自我。自由性别x 品牌创立于一次小型读书会，最初只有七个人，围坐在一间借来的会议室里，聊的是“为什么介绍自己时总要解释那么多”。</p>
+        <p>几年过去，自由性别x 从读书会长成一个覆盖多座城市的表达者社区。我们仍然保持最初的做事方式：先倾听，再表达；先确认，再称呼；先给空间，再谈主张。</p>
+        <ul class="checklist">
+          <li>每月发布一期《表达手记》，收录社群真实经验与实用建议</li>
+          <li>与心理咨询机构合作，提供低门槛的倾听与转介支持</li>
+          <li>面向学校、企业开展性别平等与多元共处主题分享</li>
+          <li>所有线下活动执行统一的称呼确认与隐私保护流程</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活方式 -->
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Living Guide</span>
+        <h2 id="lifeTitle">自由性别x 生活方式指南</h2>
+        <p>表达发生在具体的日常里：怎么介绍自己，怎么挑选衣服，怎么和家人沟通，怎么在职场里被正确称呼。以下内容来自自由性别x 社群的长期积累，欢迎按需取用。</p>
+      </div>
+      <div class="life-grid">
+
+        <article class="life-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80"
+               alt="自由性别x 生活方式栏目：衣橱中的多元穿搭选择，体现不受性别限制的自我表达" width="800" height="500" loading="lazy">
+          <div class="life-body">
+            <span class="tag">穿搭表达</span>
+            <h3>衣橱不必分性别，只需要分场合</h3>
+            <p>自由性别x 的穿搭建议只有一条核心原则：先考虑舒适与安全，再考虑风格。通勤、聚会、独处，不同场合对应不同的表达浓度，不必一次到位。</p>
+            <div class="card-foot">
+              <a class="read-link" href="#join">查看完整指南 →</a>
+              <button class="like-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">326</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="life-card">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80"
+               alt="自由性别x 社群圆桌交流场景，参与者练习自我介绍与称谓确认" width="800" height="500" loading="lazy">
+          <div class="life-body">
+            <span class="tag">沟通练习</span>
+            <h3>第一次介绍自己，可以从一句话开始</h3>
+            <p>很多表达者卡在“怎么开口”。自由性别x 建议准备三个版本：一句话版、一段话版、以及一句可以随时收回的“我还在想”。表达不是考试，答不上来也没关系。</p>
+            <div class="card-foot">
+              <a class="read-link" href="#join">查看完整指南 →</a>
+              <button class="like-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">281</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="life-card">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80"
+               alt="自由性别x 心理支持栏目：安静阅读与自我觉察的日常时刻" width="800" height="500" loading="lazy">
+          <div class="life-body">
+            <span class="tag">心理支持</span>
+            <h3>被误解之后，先照顾自己的情绪</h3>
+            <p>自由性别x 与心理咨询师共同整理了一份情绪急救清单：允许自己生气、找到一位可信赖的倾听者、把注意力放回身体。理解别人需要时间，照顾自己不需要等。</p>
+            <div class="card-foot">
+              <a class="read-link" href="#join">查看完整指南 →</a>
+              <button class="like-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">418</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="life-card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+               alt="自由性别x 职场议题：团队会议中的平等发言与称呼确认" width="800" height="500" loading="lazy">
+          <div class="life-body">
+            <span class="tag">职场共处</span>
+            <h3>把“怎么称呼你”写进团队流程</h3>
+            <p>自由性别x 为团队整理了一份称呼确认清单：入职表单增加常用称谓栏、会议名牌标注发音、群聊避免默认称呼。小改动，能显著降低沟通成本。</p>
+            <div class="card-foot">
+              <a class="read-link" href="#join">查看完整指南 →</a>
+              <button class="like-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">247</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="life-card">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=80"
+               alt="自由性别x 家庭沟通栏目：家人围坐的温和对话场景" width="800" height="500" loading="lazy">
+          <div class="life-body">
+            <span class="tag">家庭对话</span>
+            <h3>和父母沟通，先谈感受再谈概念</h3>
+            <p>自由性别x 的家庭沟通建议是：少用术语，多讲经历。告诉家人你最近在想什么、需要什么支持，把“我是谁”拆成一个个可以慢慢消化的日常片段。</p>
+            <div class="card-foot">
+              <a class="read-link" href="#join">查看完整指南 →</a>
+              <button class="like-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">502</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="life-card">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80"
+               alt="自由性别x 社群圆桌：多元表达者在开放空间分享观点" width="800" height="500" loading="lazy">
+          <div class="life-body">
+            <span class="tag">社群参与</span>
+            <h3>第一次参加活动，可以只做听众</h3>
+            <p>自由性别x 的所有活动都设“观察席”：不发言、不自我介绍、不拍照都可以。参与没有门槛，退出也没有成本，这是我们理解的安全感。</p>
+            <div class="card-foot">
+              <a class="read-link" href="#join">查看完整指南 →</a>
+              <button class="like-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">193</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物故事 -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="peopleTitle">自由性别x 人物故事</h2>
+        <p>他们来自不同城市、不同职业，共同点是：都在认真对待自己的表达。以下故事经受访者同意发布，姓名按本人意愿使用化名或本名。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="自由性别x 人物故事：来自成都的平面设计师阿澈" width="300" height="300" loading="lazy">
+          <h3>阿澈</h3>
+          <p class="role">平面设计师 · 成都</p>
+          <p>“我把衣柜整理成三个区：上班、见朋友、自己待着。自由性别x 让我意识到，分类是为了方便，不是为了限制。”</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="自由性别x 人物故事：来自杭州的高校教师林见" width="300" height="300" loading="lazy">
+          <h3>林见</h3>
+          <p class="role">高校教师 · 杭州</p>
+          <p>“我在课堂上做的第一件事，是让学生写下希望被怎么称呼。这个动作很小，但它改变了整个学期的气氛。”</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="自由性别x 人物故事：来自广州的咖啡师小满" width="300" height="300" loading="lazy">
+          <h3>小满</h3>
+          <p class="role">咖啡师 · 广州</p>
+          <p>“店里的点单牌上不写性别，只写口味。客人说这样点单轻松多了，我觉得这就是自由性别x 想要的那种日常。”</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="自由性别x 人物故事：来自北京的独立音乐人周野" width="300" height="300" loading="lazy">
+          <h3>周野</h3>
+          <p class="role">独立音乐人 · 北京</p>
+          <p>“写歌的时候我不再纠结声音该是什么样。自由性别x 给我的启发是：先做完，再讨论标签。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社群活动 + 筛选搜索 -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="eventsTitle">自由性别x 近期社群活动</h2>
+        <p>以下是自由性别x 在各地开展的公开活动。可按主题筛选，或直接搜索城市与关键词，找到适合你的那一场。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="活动筛选">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="对话" aria-pressed="false">对话沙龙</button>
+        <button class="filter-btn" type="button" data-filter="工作坊" aria-pressed="false">表达工作坊</button>
+        <button class="filter-btn" type="button" data-filter="观影" aria-pressed="false">观影共读</button>
+        <div class="search-box">
+          <label class="sr-only" for="eventSearch">搜索活动</label>
+          <input id="eventSearch" type="search" placeholder="搜索城市、主题或关键词" autocomplete="off">
+          <span class="search-hint" id="searchHint">共 6 场</span>
+        </div>
+      </div>
+
+      <div class="event-list" id="eventList">
+        <article class="event" data-tag="对话" data-text="上海 对话沙龙 自我认同 初次见面">
+          <div class="event-date"><b>12</b><span>12月</span></div>
+          <div class="event-body">
+            <h3>初次见面：把自我介绍变成一场对话</h3>
+            <p>自由性别x 上海场对话沙龙，围绕“第一次如何介绍自己”展开，现场提供三版自我介绍模板与小组练习。</p>
+            <div class="event-meta"><em>上海 · 徐汇</em><span>12月12日 14:00</span><span>限 40 人</span></div>
+          </div>
+        </article>
+        <article class="event" data-tag="工作坊" data-text="北京 表达工作坊 衣橱 穿搭 风格">
+          <div class="event-date"><b>19</b><span>12月</span></div>
+          <div class="event-body">
+            <h3>衣橱工作坊：把风格还给自己</h3>
+            <p>从整理衣柜开始，聊聊那些被“适合谁穿”限制住的选择。带上三件你犹豫很久的单品，现场一起试穿与讨论。</p>
+            <div class="event-meta"><em>北京 · 朝阳</em><span>12月19日 13:30</span><span>限 25 人</span></div>
+          </div>
+        </article>
+        <article class="event" data-tag="观影" data-text="广州 观影共读 纪录片 多元表达 讨论">
+          <div class="event-date"><b>26</b><span>12月</span></div>
+          <div class="event-body">
+            <h3>冬日观影会：镜头里的多元表达</h3>
+            <p>放映三部关于自我表达的短片，映后由自由性别x 社群主持共读与讨论，欢迎只做听众。</p>
+            <div class="event-meta"><em>广州 · 天河</em><span>12月26日 19:00</span><span>限 60 人</span></div>
+          </div>
+        </article>
+        <article class="event" data-tag="对话" data-text="成都 对话沙龙 家庭沟通 父母 理解">
+          <div class="event-date"><b>09</b><span>1月</span></div>
+          <div class="event-body">
+            <h3>和家里人聊聊：一次不吵架的沟通练习</h3>
+            <p>自由性别x 成都场，邀请心理咨询师现场带练“非暴力沟通”句式，帮助参与者准备一次家庭对话。</p>
+            <div class="event-meta"><em>成都 · 武侯</em><span>1月9日 15:00</span><span>限 30 人</span></div>
+          </div>
+        </article>
+        <article class="event" data-tag="工作坊" data-text="杭州 表达工作坊 职场 称呼 流程">
+          <div class="event-date"><b>16</b><span>1月</span></div>
+          <div class="event-body">
+            <h3>职场共处工作坊：称呼、流程与边界</h3>
+            <p>面向团队管理者与 HR 的半天工作坊，提供可落地的称呼确认清单与沟通脚本，现场分组演练。</p>
+            <div class="event-meta"><em>杭州 · 西湖</em><span>1月16日 09:30</span><span>限 20 人</span></div>
+          </div>
+        </article>
+        <article class="event" data-tag="观影" data-text="深圳 观影共读 读书会 表达手记">
+          <div class="event-date"><b>23</b><span>1月</span></div>
+          <div class="event-body">
+            <h3>表达手记共读：把一年的日记读给你听</h3>
+            <p>自由性别x 年度共读场，参与者可匿名投稿片段，由主持人现场朗读，并邀请作者回应。</p>
+            <div class="event-meta"><em>深圳 · 南山</em><span>1月23日 14:30</span><span>限 50 人</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于自由性别x 的常见问题</h2>
+        <p>这些问题来自新朋友的提问，我们整理成公开答案，也欢迎你继续补充。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">自由性别x 是一个什么样的组织？<span class="chev" aria-hidden="true">▾</span></button></h3>
+          <div class="faq-a">
+            <p>自由性别x 是一个以内容与社群为核心的多元表达品牌，通过文章、工作坊、对话沙龙与线上社群，推动对性别认同与性别表达的理解。我们不提供医疗或法律诊断，但会在需要时给出可靠的转介方向。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">参加自由性别x 的活动需要公开自己的身份吗？<span class="chev" aria-hidden="true">▾</span></button></h3>
+          <div class="faq-a">
+            <p>不需要。自由性别x 的活动默认不强制自我介绍、不强制拍照、不强制发言。报名时你可以选择“观察席”，现场工作人员会尊重你的选择，也不会追问。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">“自由性别x”里的 x 具体指什么？<span class="chev" aria-hidden="true">▾</span></button></h3>
+          <div class="faq-a">
+            <p>x 是一个开放的占位符，代表所有尚未被现有语言准确描述、但真实存在的自我状态。它不指向某一个具体身份，而是提醒我们：理解永远有继续深入的空间。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">自由性别x 的内容可以转载吗？<span class="chev" aria-hidden="true">▾</span></button></h3>
+          <div class="faq-a">
+            <p>欢迎在注明来源与作者的前提下非商业转载。如用于课程、培训或商业场景，请通过页脚邮箱联系我们获取授权。人物故事类内容涉及受访者隐私，转载前请务必先取得同意。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">如何加入自由性别x 社群或成为志愿者？<span class="chev" aria-hidden="true">▾</span></button></h3>
+          <div class="faq-a">
+            <p>你可以在本页底部的加入表单留下邮箱，我们会发送社群入口与近期活动日历。志愿者岗位包括活动执行、内容编辑与设计支持，通常每年开放两批招募。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="join">
+        <div>
+          <h2 id="joinTitle">加入自由性别x，从收到一封信开始</h2>
+          <p>留下你的邮箱，我们会寄来社群入口、活动日历与一份《表达手记》精选。也可以先关注我们的公开内容，随时再来。</p>
+        </div>
+        <div>
+          <form class="join-form" id="joinForm" novalidate>
+            <label class="sr-only" for="joinEmail">邮箱地址</label>
+            <input id="joinEmail" type="email" name="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <p class="join-note">我们只发送与自由性别x 相关的内容，可随时退订。</p>
+          <p class="join-msg" id="joinMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">自</span>自由性别x</div>
+        <p>自由性别x 关注多元性别表达与自我认同，用内容、活动与社群，为每一种真实的表达留出位置。</p>
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button" style="margin-top:.4rem">复制本页链接</button>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#vision">品牌理念</a></li>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#people">人物故事</a></li>
+          <li><a href="#events">社群活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#life">穿搭表达</a></li>
+          <li><a href="#life">沟通练习</a></li>
+          <li><a href="#life">心理支持</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>合作与投稿：hello@ziyouxingbiex.com</p>
+        <p>媒体联络：press@ziyouxingbiex.com</p>
+        <p>社群支持：community@ziyouxingbiex.com</p>
+        <button class="btn btn-ghost" id="feedbackBtn" type="button" style="margin-top:.3rem">意见反馈</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 自由性别x · 尊重差异，自由表达，平等共处</span>
+      <span class="fb-links"><a href="#top">回到顶部</a><a href="#faq">使用说明</a><a href="#join">加入社群</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭分享弹窗">✕</button>
+    <h3 id="shareTitle">分享自由性别x</h3>
+    <p>把这份关于表达与理解的页面，分享给可能需要它的人。</p>
+    <div class="copy-row">
+      <label class="sr-only" for="shareInput">页面链接</label>
+      <input id="shareInput" type="text" readonly value="https://www.ziyouxingbiex.com/">
+      <button class="btn" id="copyInModal" type="button">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭反馈弹窗">✕</button>
+    <h3 id="fbTitle">意见反馈</h3>
+    <p>我们想听到真实的感受。请选择最接近的一项，你的反馈会帮助自由性别x 做得更好。</p>
+    <div class="copy-row">
+      <button class="btn" type="button" data-fb="内容有帮助">内容有帮助</button>
+      <button class="btn btn-ghost" type="button" data-fb="希望增加活动">希望增加活动</button>
+      <button class="btn btn-ghost" type="button" data-fb="页面体验建议">页面体验建议</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "自由性别x",
+  "alternateName": "自由性别x 多元表达社区",
+  "url": "https://www.ziyouxingbiex.com/",
+  "description": "自由性别x 是一个关注多元性别表达与自我认同的社区品牌，提供理念解读、生活方式指南、人物故事与社群活动。",
+  "foundingDate": "2021",
+  "email": "hello@ziyouxingbiex.com",
+  "areaServed": "CN",
+  "knowsAbout": ["多元性别表达", "性别认同", "自我表达", "平等共处", "社群支持"],
+  "sameAs": ["https://www.ziyouxingbiex.com/"]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if(navToggle && navList){
+    navToggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    navList.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 900){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = String(n - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = String(n + 1);
+        showToast('已表示喜欢');
+      }
+    });
+  });
+
+  /* 活动筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var events = Array.prototype.slice.call(document.querySelectorAll('#eventList .event'));
+  var searchInput = document.getElementById('eventSearch');
+  var searchHint = document.getElementById('searchHint');
+  var eventList = document.getElementById('eventList');
+  var emptyTip = null;
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    events.forEach(function(ev){
+      var tag = ev.getAttribute('data-tag') || '';
+      var text = (ev.getAttribute('data-text') || '') + (ev.textContent || '');
+      var tagOk = currentFilter === 'all' || tag === currentFilter;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) !== -1;
+      if(tagOk && kwOk){
+        ev.style.display = '';
+        visible++;
+      }else{
+        ev.style.display = 'none';
+      }
+    });
+    if(searchHint){ searchHint.textContent = '共 ' + visible + ' 场'; }
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '没有找到匹配的活动，换个关键词试试，或查看全部活动。';
+        eventList.appendChild(emptyTip);
+      }
+    }else if(emptyTip){
+      emptyTip.remove();
+      emptyTip = null;
+    }
+  }
+
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      currentFilter = b.getAttribute('data-filter');
+      filterBtns.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      b.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  applyFilter();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var joinMsg = document.getElementById('joinMsg');
+  if(joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = joinEmail.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if(!ok){
+        joinMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+        joinMsg.style.color = '#ffd9cc';
+        joinEmail.focus();
+        return;
+      }
+      joinMsg.textContent = '已收到你的订阅，自由性别x 的下一封来信将发送到 ' + v;
+      joinMsg.style.color = '#fff3d6';
+      joinForm.reset();
+      showToast('订阅成功，欢迎加入自由性别x');
+    });
+  }
+
+  /* 弹窗通用 */
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal-mask'));
+  function openModal(el){
+    if(!el) return;
+    el.classList.add('open');
+    var closeBtn = el.querySelector('[data-close]');
+    if(closeBtn) closeBtn.focus();
+  }
+  function closeModal(el){
+    if(el) el.classList.remove('open');
+  }
+  modals.forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+    var c = m.querySelector('[data-close]');
+    if(c) c.addEventListener('click', function(){ closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      modals.forEach(closeModal);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  var shareModal = document.getElementById('shareModal');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      openModal(shareModal);
+      var input = document.getElementById('shareInput');
+      if(input) input.value = window.location.href;
+    });
+  }
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动选择链接'); }
+    document.body.removeChild(ta);
+  }
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  if(copyLinkBtn){
+    copyLinkBtn.addEventListener('click', function(){
+      copyText(window.location.href, '页面链接已复制');
+    });
+  }
+  var copyInModal = document.getElementById('copyInModal');
+  if(copyInModal){
+    copyInModal.addEventListener('click', function(){
+      var input = document.getElementById('shareInput');
+      var text = input ? input.value : window.location.href;
+      copyText(text, '链接已复制，去分享吧');
+    });
+  }
+
+  /* 反馈 */
+  var feedbackBtn = document.getElementById('feedbackBtn');
+  var feedbackModal = document.getElementById('feedbackModal');
+  if(feedbackBtn){
+    feedbackBtn.addEventListener('click', function(){ openModal(feedbackModal); });
+  }
+  document.querySelectorAll('[data-fb]').forEach(function(b){
+    b.addEventListener('click', function(){
+      closeModal(feedbackModal);
+      showToast('感谢反馈：' + b.getAttribute('data-fb'));
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ backTop.classList.add('show'); }
+      else{ backTop.classList.remove('show'); }
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 导航当前项高亮 */
+  var sections = ['vision','about','life','people','events','faq','join'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-list a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else{ a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
